@@ -1,6 +1,6 @@
 # Ліцензія на 3D-моделі та документацію
 
-Copyright (c) 2026 [ВАШЕ ІМ'Я АБО НІК]
+Copyright (c) 2026 [Святослав Палій]
 
 Ці матеріали поширюються за ліцензією **Creative Commons Attribution 4.0 International (CC BY 4.0)**:
 
